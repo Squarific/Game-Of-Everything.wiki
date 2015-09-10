@@ -1,0 +1,5 @@
+These are user made protocols. They are NOT mandatory. This page is meant to make it easy to discover what messages might be send. Implement whatever you like or create your own.
+
+When making your own, create a page using `protocol-SOMENAME` and add a link here.
+
+[Chat protocol](https://github.com/Squarific/Game-Of-Everything/wiki/protocol-chat)
