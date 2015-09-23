@@ -18,4 +18,4 @@ This speed is measured in units/ms where units most often are pixels. It should 
 
 * **Example**:
 
-{"type: "move", "id": "MYRANDOMID", "position": {x: 500, y: 429}, "speed": {x: 0.2, y: 0.3}}
+`{"type: "move", "id": "MYRANDOMID", "position": {x: 500, y: 429}, "speed": {x: 0.2, y: 0.3}}`
