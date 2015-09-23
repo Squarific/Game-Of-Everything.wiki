@@ -5,3 +5,4 @@ When making your own, create a page using `protocol-SOMENAME` and add a link her
 [Example of how a protocol spec might look](https://github.com/Squarific/Game-Of-Everything/wiki/protocol-example)
 
 * [Chat protocol](https://github.com/Squarific/Game-Of-Everything/wiki/protocol-chat)
+* [Move protocol](https://github.com/Squarific/Game-Of-Everything/wiki/protocol-object-movement)
