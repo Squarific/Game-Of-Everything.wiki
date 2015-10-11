@@ -9,11 +9,11 @@ This protocol is meant to add a chat to the world.
 A message will look something like 
 
 ```json
-{"name": "RANDOM NAME", "message": "A MESSAGE"}
+{"type": "chat", "name": "<RANDOM NAME>", "message": "<A MESSAGE>"}
 ```
 
 * **Example**:
 
 ```json
-{"name": "Person1", "message": "Hello, I just send a message <3"}
+{"type": "chat", "name": "Person1", "message": "Hello, I just send a message <3"}
 ```
