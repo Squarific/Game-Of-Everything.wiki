@@ -8,7 +8,7 @@ We create a protocol for object update. To use this optimally you should also ad
 
 We send an object every time a object updates. We will give an example for movement.    
 
-The object contains the property type which is a string with the constant value "move".    
+The object contains the property type which is a string with the constant value "update".    
 
 It should also contain the property ID which is a random string that identifies your object.    
 
