@@ -20,4 +20,4 @@ Rotation is the direction in which an object looks as a direction vector.
 
 * **Example**:
 
-`{"type: "move", "id": "MYRANDOMID", "position": {"x": 500, "y": 429}, "speed": {"x": 0.2, "y": 0.3}, "rotation": {x: "1", y: "2", z": "180"}}`
+`{"type: "update", "id": "MYRANDOMID", "position": {"x": 500, "y": 429}, "speed": {"x": 0.2, "y": 0.3}, "rotation": {x: "1", y: "2", z": "180"}}`
