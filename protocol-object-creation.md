@@ -38,8 +38,8 @@ Init message:
 
 Create message:
 
-`{"type": "object-creation", "data": "create", "id": "jc9275nwan8xh72k2uw"}`
-`{"type": "object-creation", "data": "create", "id": "jc9275nwan8xh72k2uw", "position": {"x": 5}, "speed": {"x": 0.1}}`
+`{"type": "object-creation", "data": "create", "objecttype": "ball", "id": "jc9275nwan8xh72k2uw"}`
+`{"type": "object-creation", "data": "create", "objecttype": "ball", "id": "jc9275nwan8xh72k2uw", "position": {"x": 5}, "speed": {"x": 0.1}}`
 
 Destroy message:
 
